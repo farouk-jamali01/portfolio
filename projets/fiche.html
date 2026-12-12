@@ -7,10 +7,11 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#faf9f6">
   <title>Projet | Farouk Jamali</title>
-  <link rel="stylesheet" href="../assets/site.css">
+  <link rel="stylesheet" href="../assets/site.css?v=2">
+  <link rel="stylesheet" href="projets.css">
   <script defer src="../assets/site.js"></script>
-  <script defer src="catalogue.js"></script>
-  <script defer src="projets.js"></script>
+  <script defer src="catalogue.js?v=2"></script>
+  <script defer src="projets.js?v=2"></script>
 </head>
 <body class="inner-page">
   <a class="skip" href="#contenu">Aller au contenu</a>
@@ -30,15 +31,17 @@
   <main id="contenu" data-project-detail>
     <section class="page-banner">
       <div class="shell">
-        <a class="back-link" href="index.html">Tous les projets</a>
+        <a class="back-link" href="index.html"><span aria-hidden="true">←</span> Tous les projets</a>
         <h1 data-project-title>Projet</h1>
-        <p data-project-summary hidden></p>
       </div>
     </section>
     <div class="shell project-content">
-      <p data-project-missing>Cette fiche est indisponible.</p>
+      <p data-project-missing hidden>Cette fiche est indisponible.</p>
       <figure class="project-cover" data-project-cover hidden><img alt=""></figure>
-      <div class="project-story" data-project-story></div>
+      <div class="project-story">
+        <p data-project-summary hidden></p>
+        <div data-project-story></div>
+      </div>
     </div>
   </main>
 
@@ -48,7 +51,7 @@
         <a class="brand" href="../index.html" aria-label="Farouk Jamali, accueil">FJ<span>.</span></a>
         <nav class="footer-nav" aria-label="Liens de pied de page">
           <a href="../index.html">Accueil</a>
-          <a href="../assets/CV-Farouk-Jamali.pdf" download>Télécharger mon CV</a>
+          <a href="../assets/CV-Farouk-Jamali.pdf?v=2" download>Télécharger mon CV</a>
           <a href="../index.html#contact">Contact</a>
         </nav>
       </div>
