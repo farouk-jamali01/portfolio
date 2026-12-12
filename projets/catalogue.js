@@ -18,6 +18,13 @@ const projets = [
           "Je termine par la commande par apprentissage itératif. Quand une machine répète un geste, l’écart entre la trajectoire prévue et la trajectoire réelle sert à ajuster la commande de l’essai suivant."
         ]
       }
-    ]
+    ],
+    document: {
+      titre: "Polycopié intégral",
+      fichier: "derivee-fractionnelle.pdf",
+      apercu: "derivee-fractionnelle-",
+      pages: 45,
+      taille: "659 ko"
+    }
   }
 ];

@@ -32,7 +32,8 @@ main:has(.project-card:only-child) .page-banner .shell {
 .project-action span { color: var(--wine); font-size: 1.35rem; line-height: 1; transition: transform .3s var(--ease); }
 .project-card:is(:hover, :focus-visible) .project-action span { transform: translateX(.3em); }
 
-.back-link { display: inline-flex; gap: .6rem; align-items: center; text-decoration: none; }
+.project-nav { display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: .4rem 1rem; margin-bottom: 1.5rem; }
+.project-nav .back-link { display: inline-flex; gap: .55rem; align-items: center; text-decoration: none; margin-bottom: 0; padding-block: .4rem; }
 .back-link span { font-size: 1.35em; line-height: 1; color: var(--wine); }
 .back-link:hover { color: var(--blue); }
 .project-content {
@@ -106,7 +107,8 @@ main:has(.project-card:only-child) .page-banner .shell {
 @media (max-width: 44rem) {
   .page-banner { padding-top: 2rem; }
   [data-project-detail] .page-banner h1 { font-size: clamp(2.1rem, 10.5vw, 3.2rem); }
-  .back-link { margin-bottom: 1rem; }
+  .project-nav { margin-bottom: .85rem; gap: .1rem .7rem; }
+  .project-nav .back-link { font-size: .9rem; gap: .3rem; }
   .project-thumbnail { max-height: 15rem; object-fit: cover; }
   .gallery-section, .project-content { padding-block: 1.5rem 2.8rem; }
   .document-actions { gap: .55rem 1.25rem; }

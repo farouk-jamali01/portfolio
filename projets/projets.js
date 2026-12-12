@@ -76,7 +76,7 @@ function creerLecteur(doc) {
   cadre.append(page, message);
   lecteur.append(barre, cadre);
 
-  function afficher(numero) {
+  function afficher(numero, recentrer = true) {
     choix.value = numero;
     precedent.disabled = numero === 1;
     suivant.disabled = numero === doc.pages;
@@ -85,6 +85,9 @@ function creerLecteur(doc) {
     page.alt = doc.titre + ", page " + numero + " sur " + doc.pages;
     page.src = doc.apercu + String(numero).padStart(2, "0") + ".jpg";
     cadre.scrollTo(0, 0);
+    if (recentrer && lecteur.getBoundingClientRect().top < barre.getBoundingClientRect().top - 1) {
+      lecteur.scrollIntoView({ block: "start", behavior: "instant" });
+    }
   }
   precedent.addEventListener("click", () => afficher(Number(choix.value) - 1));
   suivant.addEventListener("click", () => afficher(Number(choix.value) + 1));
@@ -95,12 +98,13 @@ function creerLecteur(doc) {
     zoom.textContent = agrandi ? "Réduire" : "Agrandir";
     cadre.scrollTo(0, 0);
   });
-  afficher(1);
+  afficher(1, false);
   return lecteur;
 }
 
 function creerDocument(doc) {
   const section = creerElement("section", "project-document");
+  section.id = "polycopie";
   const entete = creerElement("div", "document-heading");
   const titre = creerElement("h2", "", doc.titre);
   titre.id = "titre-document";
@@ -173,7 +177,13 @@ function afficherFiche(fiche) {
   }
 
   if (projet.document) {
-    fiche.querySelector(".project-content").append(creerDocument(projet.document));
+    const lecteur = creerDocument(projet.document);
+    fiche.querySelector(".project-content").append(lecteur);
+    const lienLecture = fiche.querySelector("[data-reader-link]");
+    if (lienLecture) lienLecture.hidden = false;
+    if (window.location.hash === "#polycopie") {
+      lecteur.scrollIntoView({ block: "start", behavior: "instant" });
+    }
   }
 }
 
