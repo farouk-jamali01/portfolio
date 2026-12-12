@@ -83,7 +83,8 @@ function creerLecteur(doc) {
     page.hidden = false;
     message.hidden = true;
     page.alt = doc.titre + ", page " + numero + " sur " + doc.pages;
-    page.src = doc.apercu + String(numero).padStart(2, "0") + ".jpg";
+    const version = doc.revision ? "?v=" + encodeURIComponent(doc.revision) : "";
+    page.src = doc.apercu + String(numero).padStart(2, "0") + ".jpg" + version;
     cadre.scrollTo(0, 0);
     if (recentrer && lecteur.getBoundingClientRect().top < barre.getBoundingClientRect().top - 1) {
       lecteur.scrollIntoView({ block: "start", behavior: "instant" });

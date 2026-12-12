@@ -21,10 +21,11 @@ const projets = [
     ],
     document: {
       titre: "Polycopié intégral",
-      fichier: "derivee-fractionnelle.pdf",
+      fichier: "derivee-fractionnelle.pdf?v=2",
+      revision: 2,
       apercu: "derivee-fractionnelle-",
-      pages: 45,
-      taille: "659 ko"
+      pages: 44,
+      taille: "655 ko"
     }
   }
 ];
