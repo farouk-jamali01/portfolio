@@ -223,10 +223,9 @@ sup { font-size: .62em; line-height: 0; }
   mask-image: linear-gradient(to right, transparent 7%, #000 21% 85%, transparent);
 }
 .availability { color: white; background: var(--navy); }
-.availability-row { display: grid; grid-template-columns: .93fr 1fr 1.06fr; align-items: center; padding-block: 2.15rem; }
-.availability-row > div { display: flex; align-items: center; gap: 1.3rem; padding-left: clamp(1.5rem, 5vw, 5rem); }
+.availability-row { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); align-items: center; padding-block: 2.15rem; }
+.availability-row > div { display: flex; align-items: center; justify-content: center; gap: 1.3rem; }
 .availability-row > div + div { border-left: 1px solid #ffffff36; }
-.availability-row > div:first-child { padding-left: .6rem; }
 .availability-row .icon { font-size: 1.6rem; color: #bcd1f6; }
 .availability-row p > span { display: block; font-size: .875rem; color: #c6d6ef; }
 .availability-row strong { display: block; font-size: clamp(1.08rem, 1.5vw, 1.3rem); letter-spacing: -.025em; font-weight: 610; margin-top: .12rem; }
@@ -359,7 +358,7 @@ summary:hover { color: var(--blue); }
   .intro .eyebrow::before { width: 1.7rem; }
   .hero-links { gap: .6rem 1.2rem; }
   .button { padding-inline: 1.25rem; min-height: 3rem; }
-  .availability-row > div { gap: 1rem; padding-left: 2rem; }
+  .availability-row > div { gap: 1rem; }
   .case { grid-template-columns: .8fr 1.2fr; gap: 2rem; }
   .case-heading h3 { font-size: 2.2rem; }
   .contact-block { flex-direction: column; align-items: flex-start; }
@@ -407,8 +406,7 @@ summary:hover { color: var(--blue); }
   .hero h1 { font-size: 7.15vw; line-height: 1.05; margin-block: 1rem 1.4rem; }
   .hero h1 em { display: inline; padding-left: .1em; }
   .intro { padding-block: 2rem 2.8rem; }
-  .availability-row { grid-template-columns: 1fr 1fr 1.12fr; }
-  .availability-row > div { padding-left: 1.3rem; gap: .9rem; }
+  .availability-row > div { gap: .9rem; }
   .availability-row .icon { font-size: 1.35rem; }
   .availability-row strong { font-size: 1rem; }
   .case { grid-template-columns: 1fr; gap: 1.8rem; }
@@ -448,7 +446,7 @@ summary:hover { color: var(--blue); }
   .hero-links .button { padding: .85rem 1.25rem; }
   .waves { width: 150%; left: -25%; mask-image: none; }
   .availability-row { grid-template-columns: 1fr; gap: 0; padding-block: .95rem; }
-  .availability-row > div, .availability-row > div:first-child {
+  .availability-row > div {
     display: grid;
     grid-template-columns: 1.6rem minmax(0, 1fr);
     justify-items: center;
