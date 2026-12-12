@@ -1,0 +1,21 @@
+# Seuls les fichiers du portfolio ci-dessous sont autorisés par défaut.
+# Ajouter ici les nouvelles illustrations ou pages après vérification.
+*
+!/.gitignore
+!/.nojekyll
+!/assets/
+!/projets/
+!/assets/CV-Farouk-Jamali.pdf
+!/assets/dm-sans-OFL.txt
+!/assets/dm-sans.woff2
+!/assets/instrument-serif-OFL.txt
+!/assets/instrument-serif-italic.woff2
+!/assets/ondes.js
+!/assets/portrait.jpg
+!/assets/site.css
+!/assets/site.js
+!/index.html
+!/projets/catalogue.js
+!/projets/fiche.html
+!/projets/index.html
+!/projets/projets.js
