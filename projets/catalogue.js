@@ -11,7 +11,7 @@ const projets = [
     annee: "Master 1, 2026-2027",
     outils: "R (ggplot2, ggiraph), Quarto",
     resume: "Dans quelle mesure la richesse, les conditions sanitaires et sociales, la pollution de l’air et le tabagisme sont-ils associés aux écarts d’espérance de vie entre pays ? Les données de la Banque mondiale couvrent 159 pays en 2022. Une régression linéaire multiple, estimée par moindres carrés ordinaires avec la correction de White pour l’hétéroscédasticité, explique 82 % de la variance (R² ajusté de 0,816). Quatre facteurs sont significatifs au seuil de 1 % : l’accès à l’assainissement, la fécondité des adolescentes, le PIB par habitant et l’appartenance à l’OCDE, associée à 2,6 années de plus à caractéristiques égales. En validation croisée, l’erreur est de 3,1 ans, proche de celle d’une forêt aléatoire. Ces associations ne sont pas causales. L’effet du PIB faiblit nettement dans un modèle à effets fixes de 2000 à 2022, et celui de l’OCDE n’est plus significatif si l’on ajoute le VIH et les dépenses de santé.",
-    contexte: "Projet réalisé à deux en première année de master. Il cherche ce qui distingue les pays où l’on vit longtemps des autres, au-delà de la seule richesse.",
+    contexte: "Projet réalisé en première année de master. Il cherche ce qui distingue les pays où l’on vit longtemps des autres, au-delà de la seule richesse.",
     illustration: {
       src: "esperance-de-vie.webp",
       alt: "Carte du monde de l’espérance de vie en 2022, de moins de 60 ans en bleu clair à plus de 80 ans en bleu foncé"
