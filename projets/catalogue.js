@@ -18,7 +18,7 @@ const projets = [
     },
     document: {
       type: "html",
-      fichier: "esperance-de-vie.html?v=1"
+      fichier: "esperance-de-vie.html?v=2"
     }
   },
   {
