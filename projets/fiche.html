@@ -3,15 +3,15 @@
 <head>
   <meta charset="utf-8">
   <meta name="referrer" content="no-referrer">
-  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; font-src 'self'; base-uri 'none'; form-action 'none'; object-src 'none'">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; font-src 'self'; frame-src 'self'; base-uri 'none'; form-action 'none'; object-src 'none'">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#faf9f6">
   <title>Projet | Farouk Jamali</title>
   <link rel="stylesheet" href="../assets/site.css?v=2">
-  <link rel="stylesheet" href="projets.css?v=3">
+  <link rel="stylesheet" href="projets.css?v=4">
   <script defer src="../assets/site.js"></script>
-  <script defer src="catalogue.js?v=4"></script>
-  <script defer src="projets.js?v=4"></script>
+  <script defer src="catalogue.js?v=5"></script>
+  <script defer src="projets.js?v=5"></script>
 </head>
 <body class="inner-page">
   <a class="skip" href="#contenu">Aller au contenu</a>
@@ -33,18 +33,16 @@
       <div class="shell">
         <div class="project-nav">
           <a class="back-link" href="index.html"><span aria-hidden="true">←</span> Tous les projets</a>
-          <a class="back-link" href="#polycopie" data-reader-link hidden>Lire le polycopié <span aria-hidden="true">↓</span></a>
         </div>
         <h1 data-project-title>Projet</h1>
+        <p data-project-context hidden></p>
       </div>
     </section>
     <div class="shell project-content">
       <p data-project-missing hidden>Cette fiche est indisponible.</p>
-      <figure class="project-cover" data-project-cover hidden><img alt=""></figure>
-      <div class="project-story">
-        <p data-project-summary hidden></p>
-        <div data-project-story></div>
-      </div>
+    </div>
+    <div class="shell project-end">
+      <a class="back-link" href="index.html"><span aria-hidden="true">←</span> Tous les projets</a>
     </div>
   </main>
 
@@ -54,7 +52,7 @@
         <a class="brand" href="../index.html" aria-label="Farouk Jamali, accueil">FJ<span>.</span></a>
         <nav class="footer-nav" aria-label="Liens de pied de page">
           <a href="../index.html">Accueil</a>
-          <a href="../assets/CV-Farouk-Jamali.pdf?v=2" download>Télécharger mon CV</a>
+          <a href="../assets/CV-Farouk-Jamali.pdf?v=3" download>Télécharger mon CV</a>
           <a href="../index.html#contact">Contact</a>
         </nav>
       </div>
