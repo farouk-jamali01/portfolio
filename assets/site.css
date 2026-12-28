@@ -253,7 +253,7 @@ summary:hover { color: var(--blue); }
 .answer p + p { margin-top: .85rem; }
 .other-work {
   display: grid;
-  grid-template-columns: 1fr 1.45fr .9fr;
+  grid-template-columns: 1.45fr .9fr;
   gap: clamp(1.5rem, 3.5vw, 3rem);
   padding-bottom: clamp(3rem, 6vw, 6rem);
 }
