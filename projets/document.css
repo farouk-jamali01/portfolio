@@ -1,0 +1,21 @@
+/* Réglages ajoutés à un document Quarto quand il est affiché dans la page d’un projet.
+   Le titre et le sommaire sont repris par la page du site. Ouvert seul, le document ne change pas. */
+html { overflow: hidden; scroll-behavior: auto !important; }
+body { display: flow-root; margin: 0; }
+#quarto-skip-link,
+#quarto-header,
+#title-block-header,
+#TOC,
+.sidebar { display: none !important; }
+#quarto-content,
+main.content {
+  display: block !important;
+  width: 100% !important;
+  max-width: none !important;
+  margin: 0 !important;
+  padding: 0 !important;
+}
+main.content > :first-child,
+#title-block-header + * { margin-top: 0 !important; }
+a.uri { overflow-wrap: anywhere; }
+:is(h1, h2, h3, h4)[tabindex="-1"]:focus { outline: none; }
